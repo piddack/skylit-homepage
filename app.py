@@ -223,7 +223,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# 상단 언어 선택 및 네비게이션 (모바일에서도 드롭다운 폭이 충분히 확보되도록 비율 조정)
+# 상단 언어 선택 및 네비게이션
 col_brand, col_lang = st.columns([2.2, 1], vertical_alignment="center")
 with col_brand:
     st.markdown(
@@ -357,7 +357,7 @@ if lang == "한국어":
             </tr>
             <tr>
                 <th>문의 이메일</th>
-                <td>contact@skylit.co.kr <em>(실제 사용하시는 이메일로 수정)</em></td>
+                <td>skylit.be@gmail.com</td>
             </tr>
         </table>
         """,
@@ -391,7 +391,7 @@ else:
             </tr>
             <tr>
                 <th>Contact</th>
-                <td>contact@skylit.co.kr <em>(Update with your official email)</em></td>
+                <td>skylit.be@gmail.com</td>
             </tr>
         </table>
         """,
